@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login Page</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f3f4f6;
+            font-family: Arial, sans-serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            min-height: 100vh;
+            padding: 15px;
+        }
+
+        .login-container {
+            background-color: white;
+            width: 450px;
+            padding: 30px;
+            border-radius: 15px;
+
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #287b96;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 20px;
+
+            border: 1px solid #ccc;
+            border-radius: 7px;
+
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #187eb5;
+        }
+
+        .captcha {
+            color: #a83250;
+            font-size: 30px;
+            font-weight: bold;
+            font-style: italic;
+
+            margin: 10px;
+            letter-spacing: 3px;
+        }
+
+        .links {
+            text-align: center;
+            margin: 15px 0 35px;
+        }
+
+        .links a {
+            color: #98566a;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .registration {
+            margin-top: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+
+            background-color: #187eb5;
+            color: white;
+
+            border: none;
+            border-radius: 7px;
+
+            font-size: 18px;
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #126b9c;
+        }
+
+        @media (max-width: 500px) {
+
+            .login-container {
+                width: 100%;
+                padding: 22px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>Login</h1>
+
+        <form>
+
+            <!-- Username -->
+            <input
+                type="text"
+                placeholder="Enter Username *"
+                required
+            >
+
+            <!-- Password -->
+            <input
+                type="password"
+                placeholder="Enter Password *"
+                required
+            >
+
+            <!-- CAPTCHA -->
+            <div class="captcha">
+                RasHMi1
+            </div>
+
+            <!-- Verification Code -->
+            <input
+                type="text"
+                placeholder="Enter verification Code"
+                required
+            >
+
+            <!-- Registration Links -->
+            <div class="links">
+
+                <a href="#">Forgot Password?</a>
+
+                <div class="registration">
+
+                    <a href="#">Parent Registration?</a>
+
+                    <a href="#">MFA Registration?</a>
+
+                </div>
+
+            </div>
+
+            <!-- Login Button -->
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
